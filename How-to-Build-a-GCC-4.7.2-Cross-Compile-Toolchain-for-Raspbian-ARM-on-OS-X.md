@@ -11,17 +11,17 @@ In the past, I've had problems with the command above so if that is also your ca
 curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby
 
 # Install packages
-* brew tap homebrew/versions
-* brew install gcc47
-* brew install autoconf
-* brew install crosstool-ng
-* brew tap homebrew/dupes
-* brew install grep --with-default-name
-* brew install gettext
-* brew link --force gettext
+- brew tap homebrew/versions
+- brew install gcc47
+- brew install autoconf
+- brew install crosstool-ng
+- brew tap homebrew/dupes
+- brew install grep --with-default-name
+- brew install gettext
+- brew link --force gettext
 
 You will also need XCode command line tools:
-* xcode-select --install
+- xcode-select --install
 
 # Make crosstools use GNU grep 
 Edit paths.sh and change the grep line to:
