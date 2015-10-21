@@ -14,8 +14,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 >curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby
 
 ## Install packages
-brew tap homebrew/versions
-
+* `brew tap homebrew/versions`
 * `brew install gcc47`
 * `brew install autoconf`
 * `brew install crosstool-ng`
