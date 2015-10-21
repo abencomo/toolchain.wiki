@@ -1,8 +1,8 @@
-The Raspberry Pi GitHub project already provides cross‐compilation toolchains, but they are only for Linux. If you use Mac OS X system for development, then you have to build your own C cross compiler and Crosstool-NG simplifies things a lot.
+The Raspberry Pi GitHub project already provides cross‐compilation toolchains, but they are only for Linux. If you use Mac OS X system for development, then you have to build your own C cross compiler.
 
 This article describes how you can establish a fully featured cross‐compilation environment for building code for the ARM Cortex-A7 platform using your OS X desktop or laptop.
 
-While all of the steps in this article work at the time it was created, it is entirely possible that some steps will change as updates are performed on the OS X releases and the toolchain. Therefore, check this page for updates. The primary aim of this article is to ensure that you grasp the concepts behind cross‐compilation.
+>While all of the steps in this article work at the time it was created, it is entirely possible that some steps will change as updates are performed on the OS X releases and the toolchain. Therefore, check this page for updates. The primary aim of this article is to ensure that you grasp the concepts behind cross‐compilation.
 
 ## Install Homebrew
 You will need Hombrew to install some dependencies. If you haven’t already installed it, then you can run the command below:
