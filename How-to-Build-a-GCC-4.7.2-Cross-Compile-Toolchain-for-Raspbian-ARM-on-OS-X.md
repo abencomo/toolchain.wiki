@@ -7,21 +7,22 @@ While all of the steps in this article work at the time it was created, it is en
 ## Install Homebrew
 You will need Hombrew to install some dependencies. If you haven’t already installed it, then you can run the command below:
 
-`ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-I've had problems with the above command in the past so if that is also your case, then you can try this one instead:
+>I've had problems with the above command in the past so if that is also your case, then you can try this one instead:
 
-`curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby`
+>curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby
 
 ## Install packages
-- `brew tap homebrew/versions`
-- brew install gcc47
-- brew install autoconf
-- brew install crosstool-ng
-- brew tap homebrew/dupes
-- brew install grep --with-default-name
-- brew install gettext
-- brew link --force gettext
+brew tap homebrew/versions
+
+* `brew install gcc47`
+* `brew install autoconf`
+>brew install crosstool-ng
+>brew tap homebrew/dupes
+brew install grep --with-default-name
+brew install gettext
+brew link --force gettext
 
 You will also need XCode command line tools:
 - xcode-select --install
