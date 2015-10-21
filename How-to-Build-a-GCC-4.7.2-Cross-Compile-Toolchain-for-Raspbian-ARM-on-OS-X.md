@@ -18,11 +18,11 @@ brew tap homebrew/versions
 
 * `brew install gcc47`
 * `brew install autoconf`
->brew install crosstool-ng
->brew tap homebrew/dupes
-brew install grep --with-default-name
-brew install gettext
-brew link --force gettext
+* `brew install crosstool-ng`
+* `brew tap homebrew/dupes`
+* `brew install grep --with-default-name`
+* `brew install gettext`
+* `brew link --force gettext`
 
 You will also need XCode command line tools:
 - xcode-select --install
