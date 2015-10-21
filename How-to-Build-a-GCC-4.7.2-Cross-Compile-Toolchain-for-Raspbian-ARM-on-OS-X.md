@@ -26,7 +26,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 You will also need XCode command line tools:
 * `xcode-select --install`
 
-## Make crosstools use GNU grep 
+## Make crosstool-ng use GNU grep 
 Edit paths.sh and change the grep line to:
 * `chmod u+w /usr/local/Cellar/crosstool-ng/1.21.0/lib/ct-ng.1.21.0/paths.sh`
 * `nano paths.sh`
