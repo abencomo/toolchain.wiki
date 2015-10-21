@@ -1,0 +1,30 @@
+The Raspberry Pi GitHub project already provides cross‐compilation toolchains, but they are only for Linux. If you use Mac OS X system for development, then you have to build your own C cross compiler and Crosstool-NG simplifies things a lot.
+
+This article describes how you can establish a fully featured cross‐compilation environment for building code for the ARM Cortex-A7 platform using your OS X desktop or laptop.
+
+While all of the steps in this article work at the time it was created, it is entirely possible that some steps will change as updates are performed on the OS X releases and the toolchain. Therefore, check this page for updates. The primary aim of this article is to ensure that you grasp the concepts behind cross‐compilation.
+
+# Install Homebrew
+You will need Hombrew to install some dependencies. If you haven’t already installed it, then you can run the command below:
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+In the past, I've had problems with the command above so if that is also your case, then you can try this one instead:
+curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby
+
+# Install packages
+* brew tap homebrew/versions
+* brew install gcc47
+* brew install autoconf
+* brew install crosstool-ng
+* brew tap homebrew/dupes
+* brew install grep --with-default-name
+* brew install gettext
+* brew link --force gettext
+
+You will also need XCode command line tools:
+* xcode-select --install
+
+# Make crosstools use GNU grep 
+Edit paths.sh and change the grep line to:
+chmod u+w /usr/local/Cellar/crosstool-ng/1.21.0/lib/ct-ng.1.21.0/paths.sh
+nano paths.sh
+export grep="/usr/local/bin/grep"
