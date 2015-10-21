@@ -14,14 +14,14 @@ I've had problems with the above command in the past so if that is also your cas
 `curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby`
 
 ## Install packages
-`- brew tap homebrew/versions
+- `brew tap homebrew/versions`
 - brew install gcc47
 - brew install autoconf
 - brew install crosstool-ng
 - brew tap homebrew/dupes
 - brew install grep --with-default-name
 - brew install gettext
-- brew link --force gettext`
+- brew link --force gettext
 
 You will also need XCode command line tools:
 - xcode-select --install
