@@ -22,6 +22,8 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 * `brew install grep --with-default-name`
 * `brew install gettext`
 * `brew link --force gettext`
+* `brew install ncurses`
+* `brew link --force ncurses`
 
 You will also need XCode command line tools:
 * `xcode-select --install`
