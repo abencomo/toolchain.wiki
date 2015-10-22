@@ -103,7 +103,27 @@ Download the Makefile file and copy it into the /Volumes/xtools-build-env/.build
 Then, download the types.h file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/rpc/ directory.
 
 ## Reconfigure settings 
-Relaunch **ct-ng menuconfig** and unselect the "Stop after extracting tarballs" option  under "Paths and misc options". Open up:
+Launch **ct-ng menuconfig** again and unselect the "Stop after extracting tarballs" option  under "Paths and misc options". Open up:
 * `ct-ng menuconfig`
 
 ![1-5](https://github.com/abencomo/images/blob/master/no-extract-traballs.png)
+
+## Run the build again
+ct-ng build
+This will now take about 20-30 minutes to build, so you can have a cup of coffee or tea!
+
+## Launch the toolchain
+* `hdiutil attach rpi-xtools.dmg
+
+Test it is to do the following:
+* `cat > test.c`
+#include <stdio.h>
+int main() { printf("Hello, world!\n"); return 0; }
+(Hit ctrl-d to escape)
+/Volumes/rpi-xtools/arm-unknown-linux-gnueabi-gcc -o test test.c
+
+Copy test over to your Raspberry Pi.
+* `rsync -rtzh --delete test pi@raspberrypi:/home/pi`
+
+Then ssh in and run the test executable
+* `ssh pi@raspberrypi '/home/pi/test'`
