@@ -1,6 +1,6 @@
 The [Raspberry Pi GitHub](https://github.com/raspberrypi/tools) project already provides cross‐compilation toolchains, but they are only for Linux. If you use a Mac OS X system for development, then you have to build your own C cross compiler.
 
-This page describes how you can establish a fully featured cross‐compilation environment for building code for the Raspberry Pi 2 (ARM Cortex-A7) platform using your OS X desktop or laptop.
+This page describes how you can establish a fully featured cross‐compilation environment for building code for the [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (ARM Cortex-A7) platform using your OS X desktop or laptop.
 
 >While all of the steps in this article work at the time it was created, it is entirely possible that some steps will change as updates are performed on the OS X releases and the toolchain. Therefore, check this page for updates. The primary aim of this article is to ensure that you grasp the concepts behind cross‐compilation.
 
