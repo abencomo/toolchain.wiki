@@ -116,12 +116,13 @@ This will now take about 20-30 minutes to build, so you can have a cup of coffee
 Run this command from terminal:
 * `hdiutil attach rpi-xtools.dmg`
 
-To test it is to do the following:
+## To test it 
+Create a test.c file in your OS X system:
 * `cat > test.c`
-#include <stdio.h>
+`#include <stdio.h>
 int main() { printf("Hello, world!\n"); return 0; }
 (Hit ctrl-d to escape)
-/Volumes/rpi-xtools/arm-unknown-linux-gnueabi-gcc -o test test.c
+/Volumes/rpi-xtools/arm-unknown-linux-gnueabi-gcc -o test test.c`
 
 Copy test over to your Raspberry Pi.
 * `rsync -rtzh --delete test pi@raspberrypi:/home/pi`
