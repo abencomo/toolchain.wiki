@@ -53,6 +53,6 @@ The next disk can be exactly the same but only 500MB in size. (When fully compil
 
 >If don't want to use Disk Utility, then you can run these 2 commands from the terminal:
 
->hdiutil create -size 6g -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname xtools-build-env xtools-build-env
+>**hdiutil create -size 6g -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname xtools-build-env xtools-build-env
 
->hdiutil create -size 500m -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname rpi-xtools rpi-xtools
+>((hdiutil create -size 500m -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname rpi-xtools rpi-xtools
