@@ -13,6 +13,17 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 
 >curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby
 
+## Update the .bash_profile
+* `nano ~/.bash_profile`
+* `export PATH=/usr/local/bin/:$PATH`
+
+Create a link to it:
+* `cd /usr/local/bin/`
+* `ln -s gcc-4.7 gcc`
+
+Verify that 4.7 is now the shell default version:
+* `gcc --version`
+
 ## Install packages
 * `brew tap homebrew/versions`
 * `brew install gcc47`
