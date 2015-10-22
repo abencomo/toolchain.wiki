@@ -68,4 +68,4 @@ Download the attached .config file and copy it into the /Volumes/xtools-build-en
 
 > The Raspberry Pi 2 has a Cortex-A7 processor with NEON optimization and supports floating-point hardware.  Therefore, the .config file is setup for -mcpu=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard
 
-Notice that using hard floats means that when you are working with floating‐point numbers on the RPi you are using the on‐chip floating‐point unit (FPU); which and the operations are much faster than soft float operations.
+>Notice that using hard floats means that when you are working with floating‐point numbers on the RPi you are using the on‐chip floating‐point unit (FPU); which and the operations are much faster than soft float operations.
