@@ -78,7 +78,7 @@ From Terminal, run these commands:
 * `cd /Volumes/xtools-build-env/`
 * `mkdir src`
 
-Download the this [.config](https://github.com/abencomo/toolchain/blob/master/ARMv7-a/config/.config) file and copy it into the /Volumes/xtools-build-env/ directory as .config (make sure it has the front .dot after was downloaded).
+Download this [.config](https://github.com/abencomo/toolchain/blob/master/ARMv7-a/config/.config) file and copy it into the /Volumes/xtools-build-env/ directory as .config (make sure it has the front .dot after it was downloaded).
 
 > The Raspberry Pi 2 has a Cortex-A7 processor with NEON optimization and supports floating-point hardware.  Therefore, the .config file is setup for -mcpu=cortex-a7 -mfpu=neon-vfpv4 -mfloat-abi=hard
 
