@@ -4,15 +4,6 @@ This page describes how you can establish a fully featured cross‐compilation e
 
 >While all of the steps in this article work at the time it was created, it is entirely possible that some steps will change as updates are performed on the OS X releases and the toolchain. Therefore, check this page for updates. The primary aim of this article is to ensure that you grasp the concepts behind cross‐compilation.
 
-## Install Homebrew
-You will need Hombrew to install some dependencies. If you haven’t already installed it, then you can run the command below:
-
-ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
-
->I've had problems with the above command in the past so if that is also your case, then you can try this one instead:
-
->curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby
-
 ## Update the .bash_profile
 * `nano ~/.bash_profile`
 * `export PATH=/usr/local/bin/:$PATH`
@@ -23,6 +14,15 @@ Create a link to it:
 
 Verify that 4.7 is now the shell default version:
 * `gcc --version`
+
+## Install Homebrew
+You will need Hombrew to install some dependencies. If you haven’t already installed it, then you can run the command below:
+
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+
+>I've had problems with the above command in the past so if that is also your case, then you can try this one instead:
+
+>curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install | ruby
 
 ## Install packages
 * `brew tap homebrew/versions`
