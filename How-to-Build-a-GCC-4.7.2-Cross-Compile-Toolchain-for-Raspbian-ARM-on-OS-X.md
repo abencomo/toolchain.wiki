@@ -56,3 +56,12 @@ The next disk can be exactly the same but only 500MB in size. (When fully compil
 >**hdiutil create -size 6g -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname xtools-build-env xtools-build-env**
 
 >**hdiutil create -size 500m -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname rpi-xtools rpi-xtools**
+
+## Set up crosstools-ng
+From Terminal, run these commands:
+* `chmod 777 /Volumes/rpi-xtools/`
+* `chmod 777 /Volumes/rpi-xtools/.Trashes/`
+* `cd /Volumes/xtools-build-env/`
+* `mkdir src`
+
+Download the attached .config file and copy it into the /Volumes/xtools-build-env/ directory as .config (make sure it has the front .dot after was downloaded).
