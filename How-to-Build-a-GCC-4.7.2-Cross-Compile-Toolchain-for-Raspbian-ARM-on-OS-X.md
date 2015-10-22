@@ -121,6 +121,7 @@ Create a **_test.c_** file in your OS X system:
 * `cat > test.c`
 
     >`#include <stdio.h>`
+
     >`int main() { printf("Hello, world!\n"); return 0; }`
 
 (Hit ctrl-d to escape)
