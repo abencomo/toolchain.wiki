@@ -31,6 +31,7 @@ You will also need XCode command line tools:
 ## Update the .bash_profile
 * `nano ~/.bash_profile`
 * `export PATH=/usr/local/bin/:$PATH`
+
 Press `control` + `x` to save the file and then source it:
 * `source ~/.bash_profile`
 
