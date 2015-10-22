@@ -63,7 +63,7 @@ Add a disk at least 6GB in size. This will house all the source code and object 
 
 The next disk can be exactly the same but only 500MB in size. (When fully compiled and compressed everything turned out to be around 107MB)
 
-![1-2](https://github.com/abencomo/images/blob/master/rpi-xtools.png)
+![1-3](https://github.com/abencomo/images/blob/master/rpi-xtools.png)
 
 >If don't want to use Disk Utility, then you can run these 2 commands from the terminal:
 
@@ -86,3 +86,5 @@ Download the attached .config file and copy it into the /Volumes/xtools-build-en
 
 Now, launch the crosstool configuration application:
 * `ct-ng menuconfig`
+
+![1-4](https://github.com/abencomo/images/blob/master/no-extract-traballs.png)
