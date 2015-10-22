@@ -39,7 +39,7 @@ From Terminal, run this command:
 
 * `mkdir xtools-images`
 
-Then, open up Disk utility and click on the New Image button.
+Then, open up Disk Utility and click on the New Image button.
 
 ![1-1](https://github.com/abencomo/images/blob/master/dmg-images.png)
 
@@ -50,3 +50,9 @@ Add a disk at least 6GB in size. This will house all the source code and object 
 The next disk can be exactly the same but only 500MB in size. (When fully compiled and compressed everything turned out to be around 107MB)
 
 ![1-2](https://github.com/abencomo/images/blob/master/rpi-xtools.png)
+
+>If don't want to use Disk Utility, then you can run these 2 commands from the terminal:
+
+>hdiutil create -size 5g -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname xtools-build-env xtools-build-env
+
+>hdiutil create -size 500m -attach -type SPARSE -fs 'Case-sensitive Journaled HFS+' -volname rpi-xtools rpi-xtools
