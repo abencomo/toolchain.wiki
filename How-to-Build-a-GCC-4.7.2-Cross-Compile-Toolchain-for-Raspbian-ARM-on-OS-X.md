@@ -87,4 +87,6 @@ Download the attached .config file and copy it into the /Volumes/xtools-build-en
 Now, launch the crosstool configuration application:
 * `ct-ng menuconfig`
 
+>Make sure that under "Paths and misc options", the "Stop after extracting tarballs" option is SELECTED, as shown below.
+
 ![1-4](https://github.com/abencomo/images/blob/master/no-extract-traballs.png)
