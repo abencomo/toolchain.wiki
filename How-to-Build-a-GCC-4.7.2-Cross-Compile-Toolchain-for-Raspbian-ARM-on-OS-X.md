@@ -2,7 +2,7 @@ The [Raspberry Pi GitHub](https://github.com/raspberrypi/tools) project already 
 
 This page describes how you can establish a fully featured cross‐compilation environment for building code for the [Raspberry Pi 2 Model B](https://www.raspberrypi.org/products/raspberry-pi-2-model-b/) (ARM Cortex-A7) platform using your OS X desktop or laptop.
 
->While all of the steps in this article work at the time it was created, it is entirely possible that some steps will change as updates are performed on the OS X releases and the toolchain. Therefore, check this page for updates.
+>While all of the steps in this article work at the time it was created, it is entirely possible that some steps will change as updates are performed on the OS X and Raspbian releases or the crosstool-ng versions. Therefore, check this page for updates.
 
 ## Install Homebrew
 You will need Hombrew to install some dependencies. If you haven’t already installed it, then you can run the command below:
