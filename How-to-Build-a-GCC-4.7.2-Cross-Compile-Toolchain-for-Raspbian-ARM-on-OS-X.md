@@ -90,3 +90,10 @@ Now, launch the crosstool configuration application:
 **Make sure that under "Paths and misc options", the "Stop after extracting tarballs" option is SELECTED, as shown below:**
 
 ![1-4](https://github.com/abencomo/images/blob/master/extract-traballs.png)
+
+## Build and extract the packages
+The first build attend opens a lot of files in parallel so you have to set this in the Terminal:
+* `ulimit -n 4096`
+* `ct-ng build`
+
+>The build command will stop after extracting all the sources.
