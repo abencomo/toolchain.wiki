@@ -121,10 +121,11 @@ Create a test.c file in your OS X system:
 * `cat > test.c`
 
     `#include <stdio.h>
+
     int main() { printf("Hello, world!\n"); return 0; }`
 
-    (Hit ctrl-d to escape)
-    * `/Volumes/rpi-xtools/arm-unknown-linux-gnueabi-gcc -o test test.c`
+(Hit ctrl-d to escape)
+* `/Volumes/rpi-xtools/arm-unknown-linux-gnueabi-gcc -o test test.c`
 
 Copy test over to your Raspberry Pi.
 * `rsync -rtzh --delete test pi@raspberrypi:/home/pi`
