@@ -112,10 +112,11 @@ Launch **ct-ng menuconfig** again and unselect the "Stop after extracting tarbal
 ct-ng build
 This will now take about 20-30 minutes to build, so you can have a cup of coffee or tea!
 
-## Launch the toolchain
-* `hdiutil attach rpi-xtools.dmg
+## To launch the toolchain
+Run this command from terminal:
+* `hdiutil attach rpi-xtools.dmg`
 
-Test it is to do the following:
+To test it is to do the following:
 * `cat > test.c`
 #include <stdio.h>
 int main() { printf("Hello, world!\n"); return 0; }
