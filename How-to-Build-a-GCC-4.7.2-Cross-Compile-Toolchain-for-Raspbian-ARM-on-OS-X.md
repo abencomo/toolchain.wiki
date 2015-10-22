@@ -109,7 +109,8 @@ Launch **ct-ng menuconfig** again and unselect the "Stop after extracting tarbal
 ![1-5](https://github.com/abencomo/images/blob/master/no-extract-traballs.png)
 
 ## Run the build again
-ct-ng build
+* `ct-ng build`
+
 This will now take about 20-30 minutes to build, so you can have a cup of coffee or tea!
 
 ## To launch the toolchain
