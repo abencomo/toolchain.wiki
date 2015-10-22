@@ -103,5 +103,5 @@ Download the Makefile file and copy it into the /Volumes/xtools-build-env/.build
 Then, download the types.h file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/rpc/ directory.
 
 ## Reconfigure settings 
-Unselect the "Stop after extracting tarballs" option  under "Paths and misc options". Open up:
+Relaunch ct-ng menuconfig and unselect the "Stop after extracting tarballs" option  under "Paths and misc options". Open up:
 * `ct-ng menuconfig`
