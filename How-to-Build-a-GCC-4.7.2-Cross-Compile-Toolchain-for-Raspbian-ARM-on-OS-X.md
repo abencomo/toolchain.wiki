@@ -42,3 +42,7 @@ From Terminal, run this command:
 Then, open up Disk utility and click on the New Image button.
 
 ![1-1](https://github.com/abencomo/images/blob/master/dmg-images.png)
+
+Add a disk at least 6GB in size. This will house all the source code and object files when all said and done.
+
+![1-2](https://github.com/abencomo/images/blob/master/xtools-build-env.png)
