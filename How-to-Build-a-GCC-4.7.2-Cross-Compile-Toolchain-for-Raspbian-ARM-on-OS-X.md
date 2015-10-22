@@ -120,9 +120,9 @@ Run this command from terminal:
 Create a test.c file in your OS X system:
 * `cat > test.c`
 
-    >#include <stdio.h>
+    >`#include <stdio.h>`
 
-    >int main() { printf("Hello, world!\n"); return 0; }
+    >`int main() { printf("Hello, world!\n"); return 0; }`
 
 (Hit ctrl-d to escape)
 * `/Volumes/rpi-xtools/arm-unknown-linux-gnueabi-gcc -o test test.c`
