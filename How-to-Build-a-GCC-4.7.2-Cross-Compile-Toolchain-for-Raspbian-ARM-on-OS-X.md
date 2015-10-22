@@ -99,8 +99,8 @@ The first build attend opens a lot of files in parallel so you have to set this 
 >The build command will stop after extracting all the sources.
 
 ## Apply patches to to glibc
-Download the Makefile file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/ directory.
-Then, download the types.h file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/rpc/ directory.
+Download this [Makefile](https://github.com/abencomo/toolchain/blob/master/ARMv7-a/patch/sunrpc/Makefile) file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/ directory.
+Then, download this [types.h](https://github.com/abencomo/toolchain/blob/master/ARMv7-a/patch/sunrpc/rpc/types.h) file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/rpc/ directory.
 
 ## Reconfigure settings 
 Launch **ct-ng menuconfig** again and unselect the "Stop after extracting tarballs" option  under "Paths and misc options". Open up:
