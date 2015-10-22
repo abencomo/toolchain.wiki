@@ -89,4 +89,4 @@ Now, launch the crosstool configuration application:
 
 **Make sure that under "Paths and misc options", the "Stop after extracting tarballs" option is SELECTED, as shown below:**
 
-![1-4](https://github.com/abencomo/images/blob/master/no-extract-traballs.png)
+![1-4](https://github.com/abencomo/images/blob/master/extract-traballs.png)
