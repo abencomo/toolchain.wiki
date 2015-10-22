@@ -122,7 +122,7 @@ Create a test.c file in your OS X system:
 
     >#include <stdio.h>
 
-    >int main() { printf("Hello, world!\n"); return 0; }`
+    >int main() { printf("Hello, world!\n"); return 0; }
 
 (Hit ctrl-d to escape)
 * `/Volumes/rpi-xtools/arm-unknown-linux-gnueabi-gcc -o test test.c`
