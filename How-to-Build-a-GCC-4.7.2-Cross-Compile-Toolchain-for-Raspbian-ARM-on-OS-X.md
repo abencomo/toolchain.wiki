@@ -33,3 +33,10 @@ Edit paths.sh and change the grep line to:
 * `chmod u+w /usr/local/Cellar/crosstool-ng/1.21.0/lib/ct-ng.1.21.0/paths.sh`
 * `nano paths.sh`
 * `export grep="/usr/local/bin/grep"`
+
+## Create two case-sensitive disk images
+From Terminal, run this command:
+
+* `mkdir xtools-images`
+
+Then, open up Disk utility and click on the New Image button.
