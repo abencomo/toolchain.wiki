@@ -97,3 +97,11 @@ The first build attend opens a lot of files in parallel so you have to set this 
 * `ct-ng build`
 
 >The build command will stop after extracting all the sources.
+
+## Apply patches to to glibc
+Download the Makefile file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/ directory.
+Then, download the types.h file and copy it into the /Volumes/xtools-build-env/.build/src/glibc-2.21/sunrpc/rpc/ directory.
+
+## Reconfigure settings 
+Unselect the "Stop after extracting tarballs" option  under "Paths and misc options". Open up:
+* `ct-ng menuconfig`
