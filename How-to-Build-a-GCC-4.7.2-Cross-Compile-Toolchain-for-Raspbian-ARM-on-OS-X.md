@@ -40,3 +40,5 @@ From Terminal, run this command:
 * `mkdir xtools-images`
 
 Then, open up Disk utility and click on the New Image button.
+
+![1-2](https://github.com/abencomo/images/blob/master/dmg-images.png)
