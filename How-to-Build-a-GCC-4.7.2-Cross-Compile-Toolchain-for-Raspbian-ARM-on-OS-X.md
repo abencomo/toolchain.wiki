@@ -28,7 +28,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 You will also need XCode command line tools:
 * `xcode-select --install`
 
-## Update the .bash_profile
+## Update ~/.bash_profile
 * `nano ~/.bash_profile`
 * `export PATH=/usr/local/bin/:$PATH`
 
