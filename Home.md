@@ -1,1 +1,1 @@
-The crosstool-NG project aims to provide a stable, easy-to-build toolchain. It will take care of downloading and configuring parts of the toolchain for your selected architecture. It also has a very useful ncurses menu system that will easily allow you to build a toolchain.
+The crosstool-NG project aims to provide a stable, easy-to-build toolchain. It will take care of downloading and configuring parts of the toolchain for your selected architecture and it includes useful ncurses menu system that will easily allow you to build a toolchain.
