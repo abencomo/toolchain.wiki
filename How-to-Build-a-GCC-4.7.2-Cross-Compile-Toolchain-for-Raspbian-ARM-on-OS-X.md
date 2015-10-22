@@ -46,3 +46,7 @@ Then, open up Disk utility and click on the New Image button.
 Add a disk at least 6GB in size. This will house all the source code and object files when all said and done.
 
 ![1-2](https://github.com/abencomo/images/blob/master/xtools-build-env.png)
+
+The next disk can be exactly the same but only 500MB in size. (When fully compiled and compressed everything turned out to be around 107MB)
+
+![1-2](https://github.com/abencomo/images/blob/master/rpi-xtools.png)
