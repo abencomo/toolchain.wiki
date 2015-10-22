@@ -105,4 +105,5 @@ Then, download the types.h file and copy it into the /Volumes/xtools-build-env/.
 ## Reconfigure settings 
 Relaunch **ct-ng menuconfig** and unselect the "Stop after extracting tarballs" option  under "Paths and misc options". Open up:
 * `ct-ng menuconfig`
+
 ![1-5](https://github.com/abencomo/images/blob/master/no-extract-traballs.png)
