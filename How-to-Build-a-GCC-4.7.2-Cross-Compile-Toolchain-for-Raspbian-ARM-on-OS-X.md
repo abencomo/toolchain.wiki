@@ -41,4 +41,4 @@ From Terminal, run this command:
 
 Then, open up Disk utility and click on the New Image button.
 
-![1-2](https://github.com/abencomo/images/blob/master/dmg-images.png)
+![1-1](https://github.com/abencomo/images/blob/master/dmg-images.png)
