@@ -19,7 +19,7 @@ ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/
 * `brew install autoconf`
 * `brew install crosstool-ng`
 * `brew tap homebrew/dupes`
-* `brew install grep --with-default-name`
+* `brew install grep --with-default-names`
 * `brew install gettext`
 * `brew link --force gettext`
 * `brew install ncurses`
